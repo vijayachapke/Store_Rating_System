@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rate Store</title>
+</head>
+<body>
+
+<h1>Rate Store</h1>
+
+<h3>Store Name: {{ store.name }}</h3>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Submit Rating
+    </button>
+
+</form>
+
+<br>
+
+<a href="{% url 'user_dashboard' %}">Back to Dashboard</a>
+
+</body>
+</html>

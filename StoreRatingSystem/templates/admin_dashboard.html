@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<h3>Total Users: {{ total_users }}</h3>
+<h3>Total Stores: {{ total_stores }}</h3>
+<h3>Total Ratings: {{ total_ratings }}</h3>
+
+<br>
+
+<a href="{% url 'add_store' %}">Add Store</a>
+
+<br><br>
+
+<a href="{% url 'store_list' %}">View Stores</a>
+
+<br><br>
+
+<a href="{% url 'logout' %}">Logout</a>
+
+</body>
+</html>

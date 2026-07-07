@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Store</title>
+</head>
+<body>
+
+<h1>Add Store</h1>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Save Store
+    </button>
+
+</form>
+
+<br>
+
+<a href="{% url 'admin_dashboard' %}">Back to Dashboard</a>
+
+</body>
+</html>
